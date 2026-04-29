@@ -1,0 +1,17 @@
+{
+    "tool_name": "PhoneKiller",
+    "version": "2.0",
+    "author": "Utsav Biswas",
+    "github": "https://github.com/utsav-404",
+    "gitlab": "https://gitlab.com/Utsav_dev",
+    "default_port": 8080,
+    "unfreeze_port": 9999,
+    "timeout": 300,
+    "exfil_dir": "output/captured/",
+    "log_dir": "output/logs/",
+    "max_payload_size": 1048576,
+    "supported_android_versions": [8, 9, 10, 11],
+    "experimental_versions": [12, 13],
+    "safety_mode": true,
+    "auto_cleanup": true
+}
